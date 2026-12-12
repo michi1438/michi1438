@@ -39,11 +39,11 @@ Minutes later Roger sitting at the table in the kitchen was caressing a newly fo
 "I'm sorry" sighed Roger "I was expecting something else, when I realised I ..." he went on out of words for what he didn't see.
 "Leave him alone Marcy, can't you tell, he was expecting to see Janice" and turning his head back on Roger "She left a week ago, I don't know where she didn't say... She just asked us to keep an eye on her home, I think she was mainly talking of watering her plants but, well... we meant to bring a little life to it I guess" At this Roger's blank look turned from the ground to the neighboors faces.
 "Do you want something to drink?" Marcy asked walking to the kettle, softened by the realization of her partner, as she walked behind Roger she signaled her howling buddy to an envelope sitting on a table in the entrance, calling his name to get his attention "Joe, get him that letter of Janice's".
-From the few word's sitting on the paper Roger thought it had to mean more, for how clear and insightful she was in speech, he couldn't think of anyone being more concise on paper...
+From the few word's sitting on the paper Roger thought it had to mean more, for how clear and insightful she was in speech, he couldn't think of anyone having been more concise on paper.
 
 it read: 
 "To friends and neighbors, I'm leaving, I need a change of air, I'll write back when I'm settled, if my son or anyone else comes for me, wait for news of where to reach me, I may need a little time...In the mean time can anyone water my garden, and keep the place in shape, anyone who needs a roof is welcome in, as it was when I lived here.
 
 Janice, Fred and Joshua in Caldwin, Corpuscus"
 
-It was written as an open letter, signed with a desination for the paper, clearly she was referencing those earlier adult year in a young's life when they traveled.
+It was written as an open letter, signed with a destination, a clear reference to those young adult's traveling years.
