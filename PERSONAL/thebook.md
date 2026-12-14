@@ -47,3 +47,4 @@ it read:
 Janice, Fred and Joshua in Caldwin, Corpuscus"
 
 It was written as an open letter, signed with a destination, a clear reference to those young adults' traveling years.
+Roger had never answerd Marcy, yet he had 2 sips left in his teacup, and old piece of folded metal made the cubic looking cup, at every edges it had rims to hold it without burning yourself and still have a notion of the heat it contained, Roger was thinking how and why they started making cups like that, why square? who thought of the rims? couldn't they have them longer? Despite it's engenuity you couldn't really hold it as you poured boilling liquids in it. He then marveled at the idea that one person probably made them out of anything any material he could find for the whole village or maybe the few neighboring villages, how much did he make of his cups.
